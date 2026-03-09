@@ -1,0 +1,28 @@
+# Core Django and DRF
+Django==5.2.10
+djangorestframework==3.16.1
+
+# Database and Caching
+django-redis==6.0.0
+redis==7.0.1
+
+# Authentication and Security
+djangorestframework_simplejwt==5.5.1
+bcrypt==5.0.0
+PyJWT==2.10.1
+
+# Django Extensions and Utilities
+django-cors-headers==4.6.0
+django-environ==0.12.0
+django-filter==25.2
+django-phonenumber-field==8.4.0
+django-safedelete==1.4.1
+import_export==4.3.14
+whitenoise==6.11.0
+
+# Third-party Integrations
+phonenumbers==9.0.21
+
+# Core Dependencies
+python-dateutil==2.9.0.post0
+python-json-logger==2.0.7

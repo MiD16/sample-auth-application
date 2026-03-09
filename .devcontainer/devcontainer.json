@@ -1,0 +1,29 @@
+{
+    "name": "Sample Auth API",
+    "dockerComposeFile": "docker-compose.yaml",
+    "service": "app",
+    "workspaceFolder": "/app",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "terminal.integrated.shell.linux": "/bin/bash"
+            },
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+                "ms-python.vscode-python-envs",
+                "ms-python.mypy-type-checker",
+                "ms-python.pylint",
+                "ms-python.isort",
+                "eamodio.gitlens",
+                "ms-python.debugpy",
+                "charliermarsh.ruff",
+                "Gruntfuggly.todo-tree",
+                "wayou.vscode-todo-highlight",
+                "vadimcn.vscode-lldb",
+                "saoudrizwan.claude-dev",
+                "tamasfe.even-better-toml"
+            ]
+        }
+    }
+}
